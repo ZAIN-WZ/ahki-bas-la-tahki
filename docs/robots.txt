@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zain-wz.github.io/ahki-bas-la-tahki/sitemap.xml

@@ -1,0 +1,24 @@
+# Build outputs
+build/
+gen/
+dist/
+*.apk
+*.aab
+*.apks
+*.idsig
+
+# Signing material — never commit these
+.keystore/
+*.jks
+*.keystore
+keystore.properties
+
+# Local SDK config
+local.properties
+
+# IDE / OS noise
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
