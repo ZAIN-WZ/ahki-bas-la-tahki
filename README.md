@@ -1,26 +1,27 @@
 <div dir="rtl" align="right">
 
-<p align="center">
-  <img src="docs/assets/icon.png" width="120" alt="أيقونة احكي بس لا تحكي — إيموجي 🤫">
-</p>
+# 🤫 احكي بس لا تحكي
 
-<h1 align="center">احكي بس لا تحكي 🤫</h1>
+**لعبة حفلات عربية أوفلاين: 12 باقة، 1173 بطاقة، 4 أوضاع، وبطاقات بالذكاء الاصطناعي. مجانية بالكامل — بدون إعلانات، بدون اشتراك، وبدون إنترنت.**
 
-<p align="center"><strong>لعبة حفلات عربية أوفلاين… وفيها بطاقات بالذكاء الاصطناعي، بس بدون فاتورة API.</strong></p>
+`Android 8.0+` • `مجاني 100%` • `بدون إعلانات` • `أوفلاين` • `بدون صلاحيات`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+">
-  <img src="https://img.shields.io/badge/100%25-FREE-7C5CFF?style=flat-square" alt="مجانية 100%">
-  <img src="https://img.shields.io/badge/NO-ADS-E53E8A?style=flat-square" alt="بدون إعلانات">
-  <img src="https://img.shields.io/badge/OFFLINE-22D3EE?style=flat-square" alt="تعمل دون إنترنت">
-  <img src="https://img.shields.io/badge/NO-PERMISSIONS-F6C453?style=flat-square" alt="بدون صلاحيات">
-</p>
+---
 
-<p align="center">
-  <a href="https://zain-wz.github.io/ahki-bas-la-tahki/"><strong>🌐 موقع التحميل</strong></a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/ZAIN-WZ/ahki-bas-la-tahki/releases/latest"><strong>⬇️ أحدث إصدار</strong></a>
-</p>
+## ⬇️ روابط التحميل
+
+### [نزّل اللعبة — APK ‏801 كيلوبايت (jsDelivr)](https://cdn.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk)
+
+الإصدار **1.0** • ملف موقّع • بدون أي صلاحيات • يعمل على Android 8.0 فأحدث.
+
+**روابط احتياطية** — إذا رابط ما فتح معك، جرّب اللي بعده:
+
+- [jsDelivr — Fastly](https://fastly.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk)
+- [jsDelivr — Gcore](https://gcore.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk)
+- [GitHub Pages](https://zain-wz.github.io/ahki-bas-la-tahki/ahki-bas-la-tahki.apk)
+- [GitHub Releases](https://github.com/ZAIN-WZ/ahki-bas-la-tahki/releases/latest/download/ahki-bas-la-tahki.apk)
+
+🌐 صفحة التحميل: **[zain-wz.github.io/ahki-bas-la-tahki](https://zain-wz.github.io/ahki-bas-la-tahki/)**
 
 ---
 
@@ -70,7 +71,7 @@
 - **بطاقات AI** مع اختيار الصعوبة وإنشاء باقة جديدة.
 - **نسخ احتياطي واستيراد:** صدّر الباقات والبطاقات والأحكام كملف JSON، واستوردها مع خيار **استبدال كامل** أو **دمج فقط**.
 - **بدون إعلانات، بدون مشتريات، بدون صلاحيات، وبدون إنترنت.**
-- تصميم عربي RTL، خطوط واضحة، وأوضاع ليلية بتناسب جو اللعبة.
+- تصميم عربي RTL، وواجهة ليلية مريحة للعين.
 
 ### الباقات
 
@@ -85,110 +86,26 @@
 
 ---
 
-## 📸 من جوّا اللعبة
+## 📲 طريقة التثبيت
 
-| الرئيسية | بطاقات AI | النسخ الاحتياطي |
-|:---:|:---:|:---:|
-| <img src="docs/assets/shot-home.webp" width="230" alt="الشاشة الرئيسية"> | <img src="docs/assets/shot-ai.webp" width="230" alt="بطاقات الذكاء الاصطناعي"> | <img src="docs/assets/shot-backup.webp" width="230" alt="النسخ الاحتياطي"> |
+1. نزّل ملف `ahki-bas-la-tahki.apk` من الرابط فوق.
+2. إذا طلب منك الجهاز السماح بالتثبيت من مصدر غير معروف، فعّل السماح للمتصفح أو مدير الملفات.
+3. ثبّت وافتح اللعبة… ويلا نلعب.
 
----
-
-## ⬇️ التحميل
-
-**الإصدار 1.0** • Android 8.0+ • حجم 801 كيلوبايت • موقّع • بدون أي صلاحية
-
-### [تحميل APK مباشر](https://github.com/ZAIN-WZ/ahki-bas-la-tahki/releases/latest/download/ahki-bas-la-tahki.apk)
-
-أو من موقع التحميل: **[zain-wz.github.io/ahki-bas-la-tahki](https://zain-wz.github.io/ahki-bas-la-tahki/)**
-
-بصمة الملف (SHA-256):
+### بصمة الملف (SHA-256)
 
 ```text
 fd458674d2b8b338203cbb91f5d6329c3896f3c62dcec833f7f1677b718a613d
 ```
 
-### طريقة التثبيت
-
-1. نزّل ملف `ahki-bas-la-tahki.apk`.
-2. إذا طلب منك الجهاز السماح بالتثبيت من مصدر غير معروف، فعّل السماح للمتصفح أو مدير الملفات.
-3. ثبّت وافتح اللعبة… ويلا نلعب.
-
-> اللعبة موقّعة، لكنها مو منشورة على Google Play. التحميل مباشر من GitHub Releases.
-
----
-
-## 🛠️ البناء من المصدر
-
-المتطلبات:
-
-- JDK 17 أو أحدث
-- Android SDK Platform 35
-- Android Build Tools 35.0.0
-
-```bash
-git clone https://github.com/ZAIN-WZ/ahki-bas-la-tahki.git
-cd ahki-bas-la-tahki
-
-export AHKI_KS_PASS="your-keystore-password"
-export AHKI_KEY_PASS="your-key-password"   # اختياري
-
-./build.sh
-```
-
-السكربت بيستخدم `ANDROID_HOME` أو `ANDROID_SDK_ROOT`، وبيسمح بتحديد:
-
-```bash
-export ANDROID_BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
-export ANDROID_JAR="$ANDROID_HOME/platforms/android-35/android.jar"
-export OUT="dist/ahki.apk"
-```
-
-إذا ما كان عندك keystore، السكربت بيولّد واحد تلقائيًا باستخدام كلمة السر اللي أعطيتها. **لا ترفع الـkeystore أو كلمات السر إلى GitHub أبدًا** — وهي أصلًا مستثناة في `.gitignore`.
-
----
-
-## 🔒 الخصوصية
-
-- **لا يوجد إذن `INTERNET`** في `AndroidManifest.xml`.
-- لا إعلانات، لا تتبّع، لا تحليلات، لا حسابات.
-- كل البيانات (الباقات، البطاقات، الأحكام، الإعدادات) محفوظة محليًا في SQLite على جهازك.
-- التصدير والاستيراد بيستخدموا منتقي الملفات في أندرويد (SAF)، والملف بيضل عندك.
-
----
-
-## ❓ أسئلة سريعة
-
-<details>
-<summary><strong>هل اللعبة مجانية فعلًا؟</strong></summary>
-<p>نعم. كل الباقات مفتوحة، ما في إعلانات، ما في مشتريات داخلية، وما في «نسخة برو» مخبّاة.</p>
-</details>
-
-<details>
-<summary><strong>هل تحتاج إنترنت؟</strong></summary>
-<p>لا. اللعبة أوفلاين بالكامل. بطاقات الـAI بتشتغل بالنسخ واللصق مع أي مساعد ذكي، والتطبيق نفسه ما بيتصل بأي سيرفر.</p>
-</details>
-
-<details>
-<summary><strong>ليش مو على Google Play؟</strong></summary>
-<p>لأن النشر على المتجر بده حساب مطور، ويمكن إعلانات تعوّض التكاليف… وإحنا ما بدنا لا هاد ولا هاد. ملف APK مباشر، نزّله والعب.</p>
-</details>
-
-<details>
-<summary><strong>هل بتشتغل على iOS؟</strong></summary>
-<p>حاليًا لأ، التطبيق أندرويد. إذا في مطور iOS حاب يتطوّع… أهلًا وسهلًا، الكود مفتوح.</p>
-</details>
-
-<details>
-<summary><strong>كيف أساعد المشروع؟</strong></summary>
-<p>قول لصحابك عن اللعبة، افتح Issue إذا لقيت مشكلة، أو ساهم بـPull Request. الدعم المعنوي مجاني كمان.</p>
-</details>
+> اللعبة موقّعة، لكنها مو منشورة على Google Play. التحميل مباشر من موقع اللعبة.
 
 ---
 
 ## 📄 الترخيص
 
-[MIT](LICENSE) — استخدمه، عدّله، وشاركه. بس خلّي اسم المشروع الأصلي معك.
+[MIT](LICENSE) — استخدمه، عدّله، وشاركه.
 
-<p align="center">صنع بحب للجمعات العربية 💜<br><sub>الذكاء الاصطناعي ساعد بالكود والبطاقات… بس الحكم النهائي للفريق الخاسر.</sub></p>
+<p align="center">صنع بحب للجمعات العربية 💜</p>
 
 </div>

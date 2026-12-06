@@ -44,7 +44,7 @@
     "price": "0",
     "priceCurrency": "USD"
   },
-  "downloadUrl": "https://github.com/ZAIN-WZ/ahki-bas-la-tahki/releases/latest/download/ahki-bas-la-tahki.apk",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk",
   "url": "https://zain-wz.github.io/ahki-bas-la-tahki/"
 }
 </script>
@@ -331,6 +331,15 @@
     background:rgba(255,255,255,.05);border:1px solid var(--line);color:#C9CEE5;
   }
   .tag.green{color:#A7F3D0;border-color:rgba(52,211,153,.22);background:rgba(52,211,153,.07)}
+  .mirrors{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;font-size:12px}
+  .mirrors>span{color:var(--muted);font-weight:700}
+  .mirrors a{
+    padding:6px 11px;border-radius:999px;
+    border:1px solid var(--line);background:rgba(255,255,255,.04);
+    color:#D9DDF0;font-weight:700;font-size:11.5px;
+    transition:border-color .2s,background .2s,color .2s;
+  }
+  .mirrors a:hover{border-color:rgba(124,92,255,.45);background:rgba(124,92,255,.12);color:#fff}
   .btn-big{padding:17px 28px;font-size:16.5px;border-radius:16px}
   .sha{margin-top:16px;font-size:12.5px;color:var(--muted)}
   .sha summary{cursor:pointer;color:#C9CEE5;font-weight:700;list-style:none}
@@ -611,7 +620,14 @@
           <span class="kicker">⬇️ التحميل المباشر</span>
           <h2>جاهز تلعب؟</h2>
           <p>نزّل الـAPK مباشرة. ملف واحد، بدون تسجيل، بدون متجر، وبدون ما تترك إيميلك. ثبّت وافتح ويلا نلعب.</p>
-          <a class="btn btn-primary btn-big" href="https://github.com/ZAIN-WZ/ahki-bas-la-tahki/releases/latest/download/ahki-bas-la-tahki.apk">⬇️ تحميل APK — 801 كيلوبايت</a>
+          <a class="btn btn-primary btn-big" href="https://cdn.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk">⬇️ تحميل APK — 801 كيلوبايت</a>
+          <div class="mirrors" aria-label="روابط تحميل احتياطية">
+            <span>روابط احتياطية:</span>
+            <a href="https://fastly.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk">jsDelivr Fastly</a>
+            <a href="https://gcore.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk">jsDelivr Gcore</a>
+            <a href="https://zain-wz.github.io/ahki-bas-la-tahki/ahki-bas-la-tahki.apk">GitHub Pages</a>
+            <a href="https://github.com/ZAIN-WZ/ahki-bas-la-tahki/releases/latest/download/ahki-bas-la-tahki.apk">GitHub Releases</a>
+          </div>
           <div class="dl-meta">
             <span class="tag">الإصدار 1.0</span>
             <span class="tag">Android 8.0+</span>
@@ -633,7 +649,7 @@
         <div class="install-step reveal"><span class="n">3</span><div><b>ثبّت والعب</b><p>افتح اللعبة، اختار باقة، ويلا نبلّش الجولة.</p></div></div>
       </div>
 
-      <p class="micro" style="text-align:center;margin-top:18px">اللعبة مو منشورة على Google Play — التحميل مباشر من GitHub Releases. وهاي كمان طريقة لنوفّر 25$ حساب مطور… ونجيب فيها بطاطا للجلسة. 🍟</p>
+      <p class="micro" style="text-align:center;margin-top:18px">اللعبة مو منشورة على Google Play — التحميل مباشر عبر jsDelivr وGitHub. وهاي كمان طريقة لنوفّر 25$ حساب مطور… ونجيب فيها بطاطا للجلسة. 🍟</p>
     </div>
   </section>
 
@@ -686,6 +702,7 @@
         <span>احكي بس لا تحكي</span>
       </a>
       <nav class="foot-links" aria-label="روابط التذييل">
+        <a href="https://cdn.jsdelivr.net/gh/ZAIN-WZ/ahki-bas-la-tahki@main/docs/ahki-bas-la-tahki.apk">تحميل مباشر</a>
         <a href="https://github.com/ZAIN-WZ/ahki-bas-la-tahki">GitHub</a>
         <a href="https://github.com/ZAIN-WZ/ahki-bas-la-tahki/releases">الإصدارات</a>
         <a href="https://github.com/ZAIN-WZ/ahki-bas-la-tahki/issues">بلّغ عن مشكلة</a>

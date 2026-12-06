@@ -3,6 +3,8 @@ build/
 gen/
 dist/
 *.apk
+# The public download is served by GitHub Pages at /ahki-bas-la-tahki.apk
+!docs/ahki-bas-la-tahki.apk
 *.aab
 *.apks
 *.idsig
